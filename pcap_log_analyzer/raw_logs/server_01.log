@@ -1,0 +1,8 @@
+2026-11-13 08:02:58 | INFO | Service worker initialized successfully
+2026-11-13 08:03:41 | INFO | Database connection pool established (size=10)
+2026-11-13 08:04:02 | WARNING | High memory usage detected at 82%
+2026-11-13 08:05:27 | ERROR | 504 | Gateway timeout while reaching upstream payment API
+2026-13-45 99:00:00 | ERROR | Invalid calendar date for CorruptedTimestampError
+2026-11-13 08:06:39 | INFO | Scheduled cache cleanup completed
+2026-11-13 08:07:29 | ERROR | 500 | Unhandled NullPointerException in order_processor
+2026-11-13 08:08:10 | INFO | Health check ping OK

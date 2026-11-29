@@ -1,0 +1,8 @@
+2026-11-13 08:02:34 | INFO | User 'admin' session token refreshed
+2026-11-13 08:03:11 | SECURITY | 192.168.1.45 | Failed login attempt (invalid password)
+2026-11-13 08:05:57 | INFO | OAuth2 handshake completed for client_id=9821
+2026-11-13 08:08:00 | SECURITY | 10.0.0.88 | Multiple failed SSH attempts detected
+2026-13-45 99:00:00 | ERROR | Invalid calendar date for CorruptedTimestampError
+2026-11-13 08:08:22 | WARNING | Deprecated TLS 1.1 cipher suite requested
+2026-11-13 08:09:00 | ERROR | 401 | JWT signature verification failed
+2026-11-13 08:10:10 | SECURITY | 203.0.113.19 | Suspicious privilege escalation blocked

@@ -1,0 +1,61 @@
+{
+    "generated_at": "2026-11-13 12:35:21",
+    "host_environment": {
+        "system": "Windows",
+        "node": "RTR",
+        "python_version": "3.11.17"
+    },
+    "summary": {
+        "files_scanned": 2,
+        "total_valid_entries": 14,
+        "critical_alerts_count": 6,
+        "corrupted_lines_skipped": 2,
+        "timespan": {
+            "start": "2026-11-13 08:02:34",
+            "end": "2026-11-13 08:10:10",
+            "duration_seconds": 456.0
+        }
+    },
+    "critical_alerts": [
+        {
+            "timestamp": "2026-11-13 08:03:11",
+            "level": "SECURITY",
+            "message": "Failed login attempt (invalid password)",
+            "ip_address": "192.168.1.45"
+        },
+        {
+            "timestamp": "2026-11-13 08:08:00",
+            "level": "SECURITY",
+            "message": "Multiple failed SSH attempts detected",
+            "ip_address": "10.0.0.88"
+        },
+        {
+            "timestamp": "2026-11-13 08:09:00",
+            "level": "ERROR",
+            "message": "JWT signature verification failed",
+            "error_code": 401
+        },
+        {
+            "timestamp": "2026-11-13 08:10:10",
+            "level": "SECURITY",
+            "message": "Suspicious privilege escalation blocked",
+            "ip_address": "203.0.113.19"
+        },
+        {
+            "timestamp": "2026-11-13 08:05:27",
+            "level": "ERROR",
+            "message": "Gateway timeout while reaching upstream payment API",
+            "error_code": 504
+        },
+        {
+            "timestamp": "2026-11-13 08:07:29",
+            "level": "ERROR",
+            "message": "Unhandled NullPointerException in order_processor",
+            "error_code": 500
+        }
+    ],
+    "parsing_warnings": [
+        "[auth_service.log] Line 5: Invalid timestamp '2026-13-45 99:00:00'",
+        "[server_01.log] Line 5: Invalid timestamp '2026-13-45 99:00:00'"
+    ]
+}
