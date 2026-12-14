@@ -1,18 +1,14 @@
 # Log Analyzer — Python CLI Diagnostics & Reporting Tool
 
-[![Python 3.12](https://shields.io)](https://python.org)
-[![PCAP Certified](https://shields.io)](https://pythoninstitute.org)
-[![Standard Library](https://shields.io)](https://python.org)
-
 > **Capstone Project — Python Institute PCAP-31-03 (Certified Associate in Python Programming)**  
 > *Author:* Raphael Komander | *Focus:* Object-Oriented Design, Decorators, Custom Exceptions, Regex Parsing & JSON Audit Reporting
 
 ---
 
 ## 1. Executive Summary
-**Log Analyzer** is a lightweight, zero-dependency command-line diagnostics utility built in Python 3.12 to parse multi-service log files (`auth_service.log`, `server_01.log`), classify severity levels, aggregate recurring failure patterns, and export structured JSON audit reports (`audit_report.json`).
+**Log Analyzer** is a lightweight, zero-dependency command-line diagnostics utility built in Python 3.11 to parse multi-service log files (`auth_service.log`, `server_01.log`), classify severity levels, aggregate recurring failure patterns, and export structured JSON audit reports (`audit_report.json`).
 
-* **Pure Python 3.12 Standard Library:** Built with zero external third-party packages (`re`, `pathlib`, `dataclasses`, `collections`, `json`, `functools`).
+* **Pure Python 3.11 Standard Library:** Built with zero external third-party packages (`re`, `pathlib`, `dataclasses`, `collections`, `json`, `functools`).
 * **Modular OOP Architecture:** Separates domain models, custom exceptions, execution decorators, and parsing/aggregation engines inside a clean Python package (`pcap_log_analyzer`).
 
 ---
